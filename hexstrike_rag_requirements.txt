@@ -1,5 +1,5 @@
 # Core MCP server (mock mode)
-mcp>=1.0.0
+mcp>=1.28.1
 
 # Phase 2: real retrieval pipeline (optional)
 # qdrant-client>=1.7.0
